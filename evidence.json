@@ -98,7 +98,7 @@
     "Which ear plugs suit the water I am in?",
     "How long would I be out of the water after surgery?"
    ],
-   "lock": "e3fbf0b9d322914b73fd0dd035701dc4c683efe1c5f2b7651ffa7f139c80cbce"
+   "lock": "4058e173fa82e73598e99375462d7a5b2a836fda61ffd35f1a2d2846f5d19741"
   },
   "ear-drum-perforation": {
    "name": "Hole in the ear drum",
@@ -210,7 +210,7 @@
       "network meta-analysis"
      ],
      "id": "2026-12-01",
-     "lock": "ff22399e9013e699d93258c98f19c8970a193aff753325d607397fcae3cc289c",
+     "lock": "a868a311b1451ee0f3a684a0e99c7cd45c36bf2fcb34944d1128b095ca35b907",
      "approvedOn": "2026-12-29"
     }
    ],
@@ -219,7 +219,7 @@
     "Is my hearing likely to improve, or is the aim a dry ear?",
     "When can I swim and fly again?"
    ],
-   "lock": "75c459b5bd4c87939fba7e59144e0eb9b5759e9161e3d30f6dbef59a82248c97"
+   "lock": "63a7ea99471d206dd2f8645631b46a7d0c576d620200f3b39deff1d237e678af"
   },
   "cholesteatoma": {
    "name": "Cholesteatoma",
@@ -329,7 +329,7 @@
       "12-18 month"
      ],
      "id": "2026-12-04",
-     "lock": "604b82dd26f3717b195de7c6b3585bbe31483226397e8c7f78a8f888e12b2829",
+     "lock": "96de9fe4a762c1e73994b81d96fcb70ee34477d79539184b916624c7f6591401",
      "approvedOn": "2026-12-31"
     },
     {
@@ -359,7 +359,7 @@
       "Retrospective"
      ],
      "id": "2026-12-05",
-     "lock": "762b08526d86a2b8b4a173fcc213b59ab40fccd9eb203565784ebef7e7627ad6",
+     "lock": "ccebc9fdf4581c66f8c330d19d72d5b86cc6cd93342ea9895ab7f727ead80935",
      "approvedOn": "2026-12-29"
     }
    ],
@@ -368,7 +368,7 @@
     "How and when will you check that it has not come back?",
     "What is likely to happen to my hearing?"
    ],
-   "lock": "e6ced8ad9ab4463740d291a84cb8004aabea066b8589f6eee769a20a04de944f"
+   "lock": "3282924f30c255c9d5bd81968f444a885fa107a569555c5cd5acdc57274c0286"
   },
   "otosclerosis": {
    "name": "Otosclerosis",
@@ -480,7 +480,7 @@
       "complete preoperative and 1-year"
      ],
      "id": "2026-12-07",
-     "lock": "049d4bced5aeee2569aad0e0ae28216d518509970e0009f82159e008744e4033",
+     "lock": "a20f18646c7598e6a67f226888bb3b28a0f29029b1e2eca5037f661d5da98edc",
      "approvedOn": "2026-12-31"
     }
    ],
@@ -489,7 +489,7 @@
     "What is the chance of my hearing getting worse?",
     "Would a hearing aid do as well for me?"
    ],
-   "lock": "6be13a473b786655d2581526a6e7fa330f9243691cbd3a2657db7f400e60207b"
+   "lock": "3700fe20e7368e477304583f5a98deef61e5023c470d3f3356af657e68d37de0"
   },
   "cochlear-implants": {
    "name": "Cochlear implants",
@@ -584,7 +584,7 @@
       "≥10 years of follow-up"
      ],
      "id": "2026-12-08",
-     "lock": "5465a36d32a580ec7cbd00ab5423023450de01c40878b891a079e5ea27e8b3bc",
+     "lock": "9c351618a1a1fff5f8fcc25cdd70872748888d8f69d3a75aec736403de15085a",
      "approvedOn": "2026-12-31"
     },
     {
@@ -613,7 +613,7 @@
       "consensus-based"
      ],
      "id": "2026-12-09",
-     "lock": "d59575e50cc30821d483a7ec1922bbb35557fc1117d2a4e39ba094d8aa86d929",
+     "lock": "3268d800d642f4475cd3efceb57e11a602da51e82107207395ce8823e1b1d8ec",
      "approvedOn": "2026-12-31"
     }
    ],
@@ -622,7 +622,7 @@
     "How much speech am I likely to understand?",
     "How much practice will I need afterwards?"
    ],
-   "lock": "842ede4584808edb483d48572e7259cea99a3414e6ef6a296d6d4ee7ea5f4714"
+   "lock": "504ecfe3dfed2e5286907e43fcc798795b9b269036029ed3f99e5c4fc7b336a8"
   },
   "vestibular-schwannoma": {
    "name": "Acoustic tumour",
@@ -714,7 +714,7 @@
       "Early growth risk"
      ],
      "id": "2026-12-10",
-     "lock": "c606af397215f190985d35d7efbab4f4e78a4e839afb56a77aa8e5271be34422",
+     "lock": "13a6e73d2197fea7150998140265c51aa881bdaa9aed9d838e7c4c1b0aee888f",
      "approvedOn": "2026-12-31"
     }
    ],
@@ -723,7 +723,7 @@
     "How often will I need a scan?",
     "How would each option affect my hearing, balance and face?"
    ],
-   "lock": "3e3c552fdf300641cbfe1c9b9cb4799e5524687ca577c45ec4f677ecf131f948"
+   "lock": "7b6731b535068470518e39f4b8a1841a57ff4268f716b18ac191515f75465b18"
   },
   "superior-canal-dehiscence": {
    "name": "Superior canal dehiscence",
@@ -814,7 +814,7 @@
       "reduced functional performance"
      ],
      "id": "2026-12-11",
-     "lock": "685c2df9f420227e33e04a3c70ace55a1fd3e9e870cb75284883650b0e730432",
+     "lock": "ce9b536137ff4b16ddd276c87324935dd2e6d9d5410cd381f83ec8eea84f4861",
      "approvedOn": "2026-12-31"
     }
    ],
@@ -823,7 +823,7 @@
     "Which of my symptoms is surgery most likely to help?",
     "What happens if I choose not to have surgery?"
    ],
-   "lock": "44e0dd79620f06a4c5a38485a1db73fc8fcfcd667207fbc404c72cff8d2b05ba"
+   "lock": "5bbff166ec172bcf5654d0a80f9ee7c5b961ef644581ad9ed803406c5e168182"
   },
   "endoscopic-ear-surgery": {
    "name": "Keyhole ear surgery",
@@ -917,7 +917,7 @@
       "21 revision"
      ],
      "id": "2026-12-12",
-     "lock": "579891b0268e8ece4847df153de9e51f121a46345d7a7eea3317a310ddc2ed42",
+     "lock": "7660b633cdd455f6625591bf41ed8e06e8d6e5493ea4074d0c708df15cc7c07d",
      "approvedOn": "2026-12-31"
     }
    ],
@@ -926,7 +926,7 @@
     "What are your own results for this operation?",
     "What would make you switch to a cut behind the ear?"
    ],
-   "lock": "485b7ab411efffda798d5163c72c758059ca75a2b585a55f48daf8d20fcc1860"
+   "lock": "0bcf86fcb490cb2e2eeafccdbbf7532a52a6bc4da5b38ffc6e0d2e3ab0e63072"
   }
  }
 }
