@@ -1,0 +1,932 @@
+{
+ "format": 1,
+ "issue": "2026-12",
+ "issueLabel": "December 2026",
+ "updated": "2026-12-31",
+ "urgent": {
+  "approved": false,
+  "intro": "",
+  "items": []
+ },
+ "conditions": {
+  "exostoses": {
+   "name": "Surfer’s ear",
+   "alternateName": "Exostoses",
+   "group": "Outer and middle ear",
+   "tile": "Bony lumps in the ear canal from cold water and wind",
+   "treatmentPage": "/exostoses-surfers-ear/",
+   "kind": "condition",
+   "summaryApproved": true,
+   "whatItIs": "Exostoses are harmless bony lumps that slowly narrow the ear canal. They can trap water and wax, which leads to infections and blocked hearing.",
+   "bottomLine": "Very common in regular surfers. Ear plugs are linked to lower risk, and most people who need surgery report that it helped.",
+   "known": [
+    {
+     "text": "About two in three surfers have it. A review of 19 studies found exostoses in 2,032 of 2,997 surfers.",
+     "source": {
+      "pmid": "37777626",
+      "title": "External auditory exostosis among surfers: a comprehensive and systematic review",
+      "firstAuthor": "Vallée",
+      "others": false,
+      "journal": "Eur Arch Otorhinolaryngol",
+      "year": 2024,
+      "doi": "10.1007/s00405-023-08258-5"
+     },
+     "mustAppear": [
+      "19 articles",
+      "2997 surfers",
+      "2032",
+      "67.8%"
+     ]
+    },
+    {
+     "text": "It is common here too. When 113 Australian surfers had their ears examined, 95% of professionals and 83% of recreational surfers had some bony growth. In the recreational group it was mostly mild.",
+     "source": {
+      "pmid": "32153980",
+      "title": "Australian surfers' awareness of 'surfer's ear'",
+      "firstAuthor": "Simas",
+      "others": true,
+      "journal": "BMJ Open Sport Exerc Med",
+      "year": 2020,
+      "doi": "10.1136/bmjsem-2019-000641"
+     },
+     "mustAppear": [
+      "113 surfers",
+      "95% in the professional",
+      "82.8%",
+      "grade 1"
+     ]
+    },
+    {
+     "text": "Time in cold water matters. In English surfers, risk rose after six or more years of surfing and with frequent winter surfing. Those who wore ear plugs or a hood had lower risk.",
+     "source": {
+      "pmid": "24619201",
+      "title": "The effects of surfing behaviour on the development of external auditory canal exostosis",
+      "firstAuthor": "Alexander",
+      "others": true,
+      "journal": "Eur Arch Otorhinolaryngol",
+      "year": 2015,
+      "doi": "10.1007/s00405-014-2950-5"
+     },
+     "mustAppear": [
+      "6 or more years",
+      "winter",
+      "wearing earplugs or a hood reduced"
+     ]
+    },
+    {
+     "text": "Surgery helps most people. In a study of 67 patients, the vast majority improved. About 15 in 100 had a complication.",
+     "source": {
+      "pmid": "34342559",
+      "title": "External auditory canal exostoses: long-term surgical satisfaction and its relationship with surgical complications",
+      "firstAuthor": "Costa",
+      "others": true,
+      "journal": "J Laryngol Otol",
+      "year": 2021,
+      "doi": "10.1017/S0022215121001547"
+     },
+     "mustAppear": [
+      "67 patients",
+      "14.9 per cent",
+      "vast majority"
+     ]
+    }
+   ],
+   "uncertain": "No good trial has tested how much ear plugs slow growths that have already started. Most studies are surveys or one-off examinations.",
+   "newStudies": [],
+   "questions": [
+    "How narrow is my ear canal, and does it need treatment now?",
+    "Which ear plugs suit the water I am in?",
+    "How long would I be out of the water after surgery?"
+   ],
+   "lock": "e3fbf0b9d322914b73fd0dd035701dc4c683efe1c5f2b7651ffa7f139c80cbce"
+  },
+  "ear-drum-perforation": {
+   "name": "Hole in the ear drum",
+   "alternateName": "Ear drum perforation and hearing reconstruction",
+   "group": "Outer and middle ear",
+   "tile": "Repairing the ear drum and the small bones of hearing",
+   "treatmentPage": "/ear-drum-perforation/",
+   "kind": "condition",
+   "summaryApproved": true,
+   "whatItIs": "Infection, injury or pressure can leave a hole in the ear drum. It may cause discharge and hearing loss. An operation using a small graft can close it.",
+   "bottomLine": "Surgery closes most holes. Smaller holes do better than larger ones, and results in children are good.",
+   "known": [
+    {
+     "text": "Around 9 in 10 smaller holes close after surgery. For holes larger than half the ear drum, it is about 83 to 85 in 100. This comes from 85 studies.",
+     "source": {
+      "pmid": "36939595",
+      "title": "Comparing Myringoplasty to Type I Tympanoplasty in Tympanic Membrane Repair: A Systematic Review and Meta-analysis",
+      "firstAuthor": "Nicholas Jungbauer",
+      "others": true,
+      "journal": "Otolaryngol Head Neck Surg",
+      "year": 2023,
+      "doi": "10.1002/ohn.191"
+     },
+     "mustAppear": [
+      "Eighty-five studies",
+      "90.2%",
+      "91.4%",
+      "82.8%",
+      "85.3%"
+     ]
+    },
+    {
+     "text": "It works well in children. Across 38 studies and 4,658 ears, about 86 in 100 ear drums closed. Results varied a lot between studies.",
+     "source": {
+      "pmid": "42900198",
+      "title": "Outcome of myringoplasty and type 1 tympanoplasty in children: a systematic review and meta-analysis",
+      "firstAuthor": "Yee",
+      "others": true,
+      "journal": "Eur Arch Otorhinolaryngol",
+      "year": 2026,
+      "doi": "10.1007/s00405-026-10712-z"
+     },
+     "mustAppear": [
+      "Thirty-eight studies",
+      "4658 ears",
+      "85.8%",
+      "substantial heterogeneity"
+     ]
+    },
+    {
+     "text": "Keyhole (endoscopic) and microscope surgery close the hole equally often. The keyhole approach was linked to less pain and a shorter operation.",
+     "source": {
+      "pmid": "38140741",
+      "title": "Endoscopic Versus Microscopic Type I Tympanoplasty: An Updated Systematic Review and Meta-analysis",
+      "firstAuthor": "Wang",
+      "others": true,
+      "journal": "Otolaryngol Head Neck Surg",
+      "year": 2024,
+      "doi": "10.1002/ohn.597"
+     },
+     "mustAppear": [
+      "No significant differences in graft success rate",
+      "shorter operative time",
+      "lower pain"
+     ]
+    },
+    {
+     "text": "Stretching the Eustachian tube with a balloon during ear drum repair did not add benefit in a trial of 68 patients with long-term middle ear disease.",
+     "source": {
+      "pmid": "40372749",
+      "title": "Tympanoplasty With Eustachian Tube Balloon Dilation for Chronic Inflammatory Middle Ear Disease: A Randomized Clinical Trial",
+      "firstAuthor": "Gey",
+      "others": true,
+      "journal": "JAMA Otolaryngol Head Neck Surg",
+      "year": 2025,
+      "doi": "10.1001/jamaoto.2025.0904"
+     },
+     "mustAppear": [
+      "68 were included",
+      "rule out the possibility of a clinically meaningful difference"
+     ]
+    }
+   ],
+   "uncertain": "Closing the hole and improving hearing are different goals. Hearing results depend on the small bones behind the ear drum, and studies measure them in different ways.",
+   "newStudies": [
+    {
+     "status": "approved",
+     "issue": "2026-12",
+     "level": "Moderate",
+     "headline": "Medicated patches may help large ear drum injuries heal",
+     "did": "Researchers combined 20 studies of 2,375 people whose ear drum had recently been torn by an injury.",
+     "found": "For large holes, patches soaked in growth factor, and antibiotic (ofloxacin) drops, helped more holes close, and close faster. No treatment gave better hearing than another.",
+     "means": "This is about fresh injuries, not long-standing holes. Growth factor treatments are specialised, so ask whether one is available and suitable for you.",
+     "limits": "Many comparisons were indirect, meaning treatments were not all tested against each other.",
+     "source": {
+      "pmid": "43245017",
+      "title": "Comparative Efficacy of Regenerative Therapies for Acute Traumatic Tympanic Membrane Perforation: A Systematic Review and Network Meta-Analysis",
+      "firstAuthor": "Kim",
+      "others": true,
+      "journal": "Otol Neurotol",
+      "year": 2026,
+      "doi": "10.1097/MAO.0000000000005152"
+     },
+     "mustAppear": [
+      "Twenty studies including 2375",
+      "growth factor-containing gelfoam patch",
+      "ofloxacin",
+      "Hearing outcomes did not differ significantly",
+      "network meta-analysis"
+     ],
+     "id": "2026-12-01",
+     "lock": "ff22399e9013e699d93258c98f19c8970a193aff753325d607397fcae3cc289c",
+     "approvedOn": "2026-12-29"
+    }
+   ],
+   "questions": [
+    "How big is the hole, and what is my chance of it closing?",
+    "Is my hearing likely to improve, or is the aim a dry ear?",
+    "When can I swim and fly again?"
+   ],
+   "lock": "75c459b5bd4c87939fba7e59144e0eb9b5759e9161e3d30f6dbef59a82248c97"
+  },
+  "cholesteatoma": {
+   "name": "Cholesteatoma",
+   "alternateName": "Skin growth in the middle ear",
+   "group": "Outer and middle ear",
+   "tile": "A skin growth behind the ear drum that needs surgery",
+   "treatmentPage": "/cholesteatoma/",
+   "kind": "condition",
+   "summaryApproved": true,
+   "whatItIs": "Cholesteatoma is skin growing in the wrong place, behind the ear drum. It is not cancer, but it can damage the hearing bones and nearby structures, so it is usually removed.",
+   "bottomLine": "Surgery works, but cholesteatoma can come back. Long-term checks, often with a special MRI scan, are part of the treatment.",
+   "known": [
+    {
+     "text": "A special MRI scan can look for cholesteatoma after surgery. The newer type of scan found about 9 in 10 cases that had returned or been left behind.",
+     "source": {
+      "pmid": "27701821",
+      "title": "Diffusion-weighted magnetic resonance imaging for residual and recurrent cholesteatoma: a systematic review and meta-analysis",
+      "firstAuthor": "Muzaffar",
+      "others": true,
+      "journal": "Clin Otolaryngol",
+      "year": 2017,
+      "doi": "10.1111/coa.12762"
+     },
+     "mustAppear": [
+      "89.79",
+      "non-EPI",
+      "27 met"
+     ]
+    },
+    {
+     "text": "Filling the space left in the bone may lower the chance of return. Across 13 studies of 1,534 patients, it came back in 4.6% and some was left behind in 5.4%.",
+     "source": {
+      "pmid": "29543959",
+      "title": "Single-Stage Mastoid Obliteration in Cholesteatoma Surgery and Recurrent and Residual Disease Rates: A Systematic Review",
+      "firstAuthor": "van der Toom",
+      "others": true,
+      "journal": "JAMA Otolaryngol Head Neck Surg",
+      "year": 2018,
+      "doi": "10.1001/jamaoto.2017.3401"
+     },
+     "mustAppear": [
+      "13 studies (1534 patients)",
+      "4.6%",
+      "5.4%"
+     ]
+    },
+    {
+     "text": "Pooled results from 13 studies found less cholesteatoma returning after keyhole (endoscopic) surgery than after microscope surgery. Hearing results were similar.",
+     "source": {
+      "pmid": "33360773",
+      "title": "Endoscopic versus microscopic surgery for treatment of middle ear cholesteatoma: A systematic review and meta-analysis",
+      "firstAuthor": "Li",
+      "others": true,
+      "journal": "Am J Otolaryngol",
+      "year": 2021,
+      "doi": "10.1016/j.amjoto.2020.102451"
+     },
+     "mustAppear": [
+      "Thirteen studies",
+      "significantly lower in the EES",
+      "no significant differences in other parameters"
+     ]
+    },
+    {
+     "text": "How far the disease has spread may matter more than the type of operation. That was the finding in 201 patients in Colombia.",
+     "source": {
+      "pmid": "43198433",
+      "title": "Factors associated with early cholesteatoma recurrence after surgery: A retrospective cohort study",
+      "firstAuthor": "Riaño",
+      "others": true,
+      "journal": "Am J Otolaryngol",
+      "year": 2026,
+      "doi": "10.1016/j.amjoto.2026.105020"
+     },
+     "mustAppear": [
+      "201 patients",
+      "more strongly associated with disease extent"
+     ]
+    }
+   ],
+   "uncertain": "There are few fair trials comparing operations. Surgeons often choose the operation to suit the disease, which makes results hard to compare.",
+   "newStudies": [
+    {
+     "status": "approved",
+     "issue": "2026-12",
+     "level": "Early",
+     "headline": "Cholesteatoma comes back more often in young people",
+     "did": "Doctors followed 128 cholesteatoma operations for a typical 5.8 years.",
+     "found": "Within five years it had returned, or been left behind, in about 54% of ears in patients under 20 and 19% in adults. Most was disease left behind, not new growth.",
+     "means": "Children need close follow-up. The authors suggest active checks 12 to 18 months after surgery, then long-term review.",
+     "limits": "One group of patients, looked at afterwards. Rates differ between hospitals.",
+     "source": {
+      "pmid": "42989494",
+      "title": "Cholesteatoma Recidivism in Pediatric Versus Adult Patients: Disease Extent and Prognostic Factors",
+      "firstAuthor": "Homolac",
+      "others": true,
+      "journal": "Laryngoscope",
+      "year": 2026,
+      "doi": "10.1002/lary.71038"
+     },
+     "mustAppear": [
+      "128 primary cholesteatoma surgeries",
+      "5.8 years",
+      "53.9%",
+      "19.1%",
+      "< 20 years",
+      "12-18 month"
+     ],
+     "id": "2026-12-04",
+     "lock": "604b82dd26f3717b195de7c6b3585bbe31483226397e8c7f78a8f888e12b2829",
+     "approvedOn": "2026-12-31"
+    },
+    {
+     "status": "approved",
+     "issue": "2026-12",
+     "level": "Early",
+     "headline": "Three materials for filling the bone work about equally well",
+     "did": "Three Dutch hospitals compared bone paste, a bone-like mineral and bioactive glass in 253 patients.",
+     "found": "More than 91% had good control of infection after a year. Cholesteatoma was found again in about 13%, with no clear difference between materials.",
+     "means": "If your surgeon plans to fill the space, the choice of material may not change your result much.",
+     "limits": "Patients were not randomly allocated, and some had other ear disease, not cholesteatoma.",
+     "source": {
+      "pmid": "43222735",
+      "title": "Safety and Efficacy of Mastoid Obliteration With Bone Pâté, Hydroxyapatite and S53P4 Bioactive Glass in Cholesteatoma and Chronic Suppurative Otitis Media Surgery: A Retrospective Comparison Study",
+      "firstAuthor": "Lindeboom",
+      "others": true,
+      "journal": "Otol Neurotol",
+      "year": 2026,
+      "doi": "10.1097/MAO.0000000000005116"
+     },
+     "mustAppear": [
+      "n=253",
+      "Three large teaching hospitals",
+      "over 91%",
+      "12.7%",
+      "no significant difference",
+      "Retrospective"
+     ],
+     "id": "2026-12-05",
+     "lock": "762b08526d86a2b8b4a173fcc213b59ab40fccd9eb203565784ebef7e7627ad6",
+     "approvedOn": "2026-12-29"
+    }
+   ],
+   "questions": [
+    "How far has it spread, and which operation suits that?",
+    "How and when will you check that it has not come back?",
+    "What is likely to happen to my hearing?"
+   ],
+   "lock": "e6ced8ad9ab4463740d291a84cb8004aabea066b8589f6eee769a20a04de944f"
+  },
+  "otosclerosis": {
+   "name": "Otosclerosis",
+   "alternateName": "Stapedectomy (stapes) surgery",
+   "group": "Outer and middle ear",
+   "tile": "A stiff hearing bone, treated with surgery or hearing aids",
+   "treatmentPage": "/otosclerosis-stapedectomy-surgery/",
+   "kind": "condition",
+   "summaryApproved": true,
+   "whatItIs": "In otosclerosis the smallest hearing bone, the stapes, becomes stuck. Sound cannot pass through properly. Surgery replaces part of the bone with a tiny piston. The hearing gap on your test shows how much hearing surgery might recover.",
+   "bottomLine": "Surgery improves hearing for most people. A small number are no better or worse, so it is worth asking about your own chances.",
+   "known": [
+    {
+     "text": "Keyhole and microscope surgery give similar hearing results. A review of 12 studies found taste changes were less common after the keyhole approach, though the studies varied.",
+     "source": {
+      "pmid": "33528314",
+      "title": "Systematic Review and Meta-analysis of Endoscopic vs Microscopic Stapes Surgery for Stapes Fixation",
+      "firstAuthor": "Ho",
+      "others": true,
+      "journal": "Otolaryngol Head Neck Surg",
+      "year": 2021,
+      "doi": "10.1177/0194599821990669"
+     },
+     "mustAppear": [
+      "12 remained",
+      "similar operative times, complications, and hearing outcomes",
+      "15.2% increased incidence in postoperative dysgeusia in the microscopic",
+      "heterogeneous"
+     ]
+    },
+    {
+     "text": "In a small trial of 32 patients, hearing improved equally with both approaches. Pain scores were lower after keyhole surgery.",
+     "source": {
+      "pmid": "38112392",
+      "title": "Endoscopic Versus Microscopic Stapedotomy: A Randomized Clinical Trial",
+      "firstAuthor": "Emami",
+      "others": true,
+      "journal": "Laryngoscope",
+      "year": 2024,
+      "doi": "10.1002/lary.31241"
+     },
+     "mustAppear": [
+      "Thirty-two patients",
+      "no statistical differences",
+      "higher in the microscopic group"
+     ]
+    },
+    {
+     "text": "In a Sydney series of 69 keyhole operations, 87% closed the hearing gap to within 10 decibels. Prof Patel is one of the authors of this study.",
+     "source": {
+      "pmid": "32925837",
+      "title": "Endoscopic Stapedectomy: Collective Experience From a Large Australian Center",
+      "firstAuthor": "Vaughan",
+      "others": true,
+      "journal": "Otol Neurotol",
+      "year": 2020,
+      "doi": "10.1097/MAO.0000000000002762"
+     },
+     "mustAppear": [
+      "Sixty nine patients",
+      "(87%)",
+      "Sydney Endoscopic Ear Surgery"
+     ]
+    },
+    {
+     "text": "Steroid medicine placed in the ear during surgery may reduce dizziness afterwards. It did not improve hearing. This comes from four studies of 272 patients.",
+     "source": {
+      "pmid": "43244160",
+      "title": "Efficacy of Local Dexamethasone Administration During Stapedotomy: A Systematic Review and Meta-Analysis",
+      "firstAuthor": "Albazee",
+      "others": true,
+      "journal": "Ann Otol Rhinol Laryngol",
+      "year": 2026,
+      "doi": "10.1177/00034894261519901"
+     },
+     "mustAppear": [
+      "Four studies involving 272",
+      "lower incidence of postoperative dizziness",
+      "does not demonstrate a significant effect on audiological"
+     ]
+    }
+   ],
+   "uncertain": "Trials comparing techniques are small. Fluoride tablets have been studied to slow hearing loss, but the quality of that evidence is modest.",
+   "newStudies": [
+    {
+     "status": "approved",
+     "issue": "2026-12",
+     "level": "Moderate",
+     "headline": "Who is less likely to benefit from stapes surgery",
+     "did": "Sweden’s national register followed 1,813 adults for a year after their first operation.",
+     "found": "Hearing was unchanged or worse in 7%. This was more likely in people with a smaller hearing gap or milder hearing loss before surgery, and in those aged 55 or over.",
+     "means": "If your hearing loss is mild, waiting or using a hearing aid may be reasonable. Ask how your own hearing test compares.",
+     "limits": "Only people with complete hearing tests were included, so the true figure could differ.",
+     "source": {
+      "pmid": "42974840",
+      "title": "Predictors of Poor Hearing Outcomes Following Primary Stapes Surgery: A Study From the Swedish Quality Register for Otosclerosis Surgery",
+      "firstAuthor": "Björsne",
+      "others": true,
+      "journal": "Otol Neurotol",
+      "year": 2027,
+      "doi": "10.1097/MAO.0000000000005099"
+     },
+     "mustAppear": [
+      "1813 adult",
+      "7% of cases",
+      "55 to 64",
+      "smaller preoperative ABG",
+      "lower AC thresholds",
+      "complete preoperative and 1-year"
+     ],
+     "id": "2026-12-07",
+     "lock": "049d4bced5aeee2569aad0e0ae28216d518509970e0009f82159e008744e4033",
+     "approvedOn": "2026-12-31"
+    }
+   ],
+   "questions": [
+    "How big is my hearing gap, and what gain is realistic?",
+    "What is the chance of my hearing getting worse?",
+    "Would a hearing aid do as well for me?"
+   ],
+   "lock": "6be13a473b786655d2581526a6e7fa330f9243691cbd3a2657db7f400e60207b"
+  },
+  "cochlear-implants": {
+   "name": "Cochlear implants",
+   "alternateName": "When hearing aids are not enough",
+   "group": "Inner ear, nerve and keyhole surgery",
+   "tile": "For severe hearing loss or deafness in one ear",
+   "treatmentPage": "/cochlear-implants/",
+   "kind": "procedure",
+   "summaryApproved": true,
+   "whatItIs": "A cochlear implant turns sound into electrical signals that go straight to the hearing nerve. It is for people who no longer get clear speech from hearing aids, and for some people deaf in one ear.",
+   "bottomLine": "Implants improve speech understanding for most suitable adults, including older adults. Regular use and practice matter.",
+   "known": [
+    {
+     "text": "They help deafness in one ear. In a trial of 120 people, those with an implant understood speech in noise better at two years than those using other devices or no treatment.",
+     "source": {
+      "pmid": "39820302",
+      "title": "Speech Perception in Noise After Cochlear Implantation for Single-Sided Deafness: A Randomized Clinical Trial",
+      "firstAuthor": "van Heteren",
+      "others": true,
+      "journal": "JAMA Otolaryngol Head Neck Surg",
+      "year": 2025,
+      "doi": "10.1001/jamaoto.2024.4760"
+     },
+     "mustAppear": [
+      "120 included patients",
+      "24 months",
+      "outperformed the BCD, CROS, and no treatment"
+     ]
+    },
+    {
+     "text": "Older adults benefit. An overview of 21 reviews found better hearing and speech, and better quality of life. The effect on memory and thinking was partial. Many of those reviews were low quality.",
+     "source": {
+      "pmid": "42568320",
+      "title": "The effect of cochlear implantation in older adults: an umbrella review of systematic reviews and meta-analyses",
+      "firstAuthor": "Ge",
+      "others": true,
+      "journal": "Cochlear Implants Int",
+      "year": 2026,
+      "doi": "10.1080/14670100.2026.2704308"
+     },
+     "mustAppear": [
+      "21 reviews",
+      "Cognitive improvements were partial",
+      "Quality of life improved overall",
+      "critically low confidence"
+     ]
+    },
+    {
+     "text": "Most complications are minor. In 443 people implanted since 2010 at one centre, about 18 in 100 had a complication, and most settled with medical treatment.",
+     "source": {
+      "pmid": "43110154",
+      "title": "Cochlear implantation complications: a 20-year comparative analysis of 881 consecutive cases",
+      "firstAuthor": "Michela",
+      "others": true,
+      "journal": "Acta Otorrinolaringol Esp (Engl Ed)",
+      "year": 2026,
+      "doi": "10.1016/j.otoeng.2026.512418"
+     },
+     "mustAppear": [
+      "78/443",
+      "17,6%",
+      "Most of the complications were minor"
+     ]
+    }
+   ],
+   "uncertain": "Doctors still cannot predict exactly how well one person will hear. Results depend on how long you have been deaf, your hearing nerve and how much you use the implant.",
+   "newStudies": [
+    {
+     "status": "approved",
+     "issue": "2026-12",
+     "level": "Early",
+     "headline": "Hearing gains last at least ten years in older adults",
+     "did": "Researchers followed 98 people who were 60 or older when they received an implant.",
+     "found": "Word understanding rose by about 54 percentage points at one year and was still up by 60 at ten years. People implanted after 70 did as well as those in their sixties.",
+     "means": "Age alone is not a reason to rule out an implant. People who wore it for more hours each day understood more words.",
+     "limits": "It included only people who came back for ten years, who may have done better than others.",
+     "source": {
+      "pmid": "43052067",
+      "title": "Long-Term Use of Cochlear Implants in the Older Adult Population",
+      "firstAuthor": "Hatley",
+      "others": true,
+      "journal": "Audiol Neurootol",
+      "year": 2026,
+      "doi": "10.1159/000553546"
+     },
+     "mustAppear": [
+      "98 patients",
+      "54.2%",
+      "60.0%",
+      "≥70 versus <70",
+      "Greater average daily CI use",
+      "≥10 years of follow-up"
+     ],
+     "id": "2026-12-08",
+     "lock": "5465a36d32a580ec7cbd00ab5423023450de01c40878b891a079e5ea27e8b3bc",
+     "approvedOn": "2026-12-31"
+    },
+    {
+     "status": "approved",
+     "issue": "2026-12",
+     "level": "Expert agreement",
+     "headline": "Australia and New Zealand now have shared implant guidelines",
+     "did": "A panel that included people with lived experience of hearing loss adapted international guidelines over 18 months.",
+     "found": "They cover when to refer an adult, how to assess them, who is suitable and how to measure results. More than 80% of those consulted agreed.",
+     "means": "If hearing aids no longer give you clear speech, you can ask your GP or audiologist for a cochlear implant assessment.",
+     "limits": "This is agreed expert advice based on evidence, not a new study of patients.",
+     "source": {
+      "pmid": "43040621",
+      "title": "Australian and New Zealand Living Guidelines for Cochlear Implantation in Adults: A Consensus-Based and Evidence-Informed Guideline Adaptation Process",
+      "firstAuthor": "Leigh",
+      "others": true,
+      "journal": "ANZ J Surg",
+      "year": 2026,
+      "doi": "10.1111/ans.71057"
+     },
+     "mustAppear": [
+      "Over 18 months",
+      "lived experience",
+      "exceeded 80%",
+      "referral for cochlear implant",
+      "consensus-based"
+     ],
+     "id": "2026-12-09",
+     "lock": "d59575e50cc30821d483a7ec1922bbb35557fc1117d2a4e39ba094d8aa86d929",
+     "approvedOn": "2026-12-31"
+    }
+   ],
+   "questions": [
+    "Am I suitable, and what tests will show that?",
+    "How much speech am I likely to understand?",
+    "How much practice will I need afterwards?"
+   ],
+   "lock": "842ede4584808edb483d48572e7259cea99a3414e6ef6a296d6d4ee7ea5f4714"
+  },
+  "vestibular-schwannoma": {
+   "name": "Acoustic tumour",
+   "alternateName": "Vestibular schwannoma",
+   "group": "Inner ear, nerve and keyhole surgery",
+   "tile": "A non-cancerous growth on the balance nerve",
+   "treatmentPage": "/acoustic-tumors-vestibular-schwannoma/",
+   "kind": "condition",
+   "summaryApproved": true,
+   "whatItIs": "A vestibular schwannoma, also called an acoustic neuroma, is a benign growth on the nerve between the inner ear and the brain. It can cause hearing loss in one ear, ringing and imbalance.",
+   "bottomLine": "Many small tumours can be watched with regular scans. Large ones usually need surgery.",
+   "known": [
+    {
+     "text": "There are three main choices: watching with MRI scans, focused radiation, and surgery. The best one depends on your symptoms, the size of the tumour and the experience of the team.",
+     "source": {
+      "pmid": "31504802",
+      "title": "EANO guideline on the diagnosis and treatment of vestibular schwannoma",
+      "firstAuthor": "Goldbrunner",
+      "others": true,
+      "journal": "Neuro Oncol",
+      "year": 2020,
+      "doi": "10.1093/neuonc/noz153"
+     },
+     "mustAppear": [
+      "observation, surgical resection, fractionated radiotherapy, and radiosurgery",
+      "clinical presentation, tumor size, and expertise"
+     ]
+    },
+    {
+     "text": "In a trial of 100 people with small or medium tumours, early radiation shrank the tumour more over four years. Symptoms, hearing and quality of life were mostly no different from waiting.",
+     "source": {
+      "pmid": "37526718",
+      "title": "Upfront Radiosurgery vs a Wait-and-Scan Approach for Small- or Medium-Sized Vestibular Schwannoma: The V-REX Randomized Clinical Trial",
+      "firstAuthor": "Dhayalan",
+      "others": true,
+      "journal": "JAMA",
+      "year": 2023,
+      "doi": "10.1001/jama.2023.12222"
+     },
+     "mustAppear": [
+      "100 patients",
+      "4 years",
+      "Of 26 secondary outcomes, 25 showed no significant difference"
+     ]
+    },
+    {
+     "text": "In the group that waited, 56% needed no treatment during those four years.",
+     "source": {
+      "pmid": "37526718",
+      "title": "Upfront Radiosurgery vs a Wait-and-Scan Approach for Small- or Medium-Sized Vestibular Schwannoma: The V-REX Randomized Clinical Trial",
+      "firstAuthor": "Dhayalan",
+      "others": true,
+      "journal": "JAMA",
+      "year": 2023,
+      "doi": "10.1001/jama.2023.12222"
+     },
+     "mustAppear": [
+      "28 (56%) remained untreated"
+     ]
+    }
+   ],
+   "uncertain": "European experts rate the evidence behind treatment choices as low compared with other tumours in the head.",
+   "newStudies": [
+    {
+     "status": "approved",
+     "issue": "2026-12",
+     "level": "Moderate",
+     "headline": "What 19,092 patients show about growth",
+     "did": "The UK national register looked at people diagnosed at 22 centres between 2003 and 2024.",
+     "found": "About 56% of tumours had not grown at five years, and 44% at ten years. Among the smallest tumours, 96% of people had not needed surgery at five years.",
+     "means": "Watching first is reasonable for many small tumours. Growth is more likely early on, so do not miss the first few years of scans.",
+     "limits": "A register describes what happened. It cannot show which treatment is best.",
+     "source": {
+      "pmid": "43224089",
+      "title": "Epidemiology of vestibular schwannoma in the United Kingdom: a national registry study",
+      "firstAuthor": "Gowrishankar",
+      "others": true,
+      "journal": "Acta Neurochir (Wien)",
+      "year": 2026,
+      "doi": "10.1007/s00701-026-07110-z"
+     },
+     "mustAppear": [
+      "19,092",
+      "22 centers",
+      "2003-2024",
+      "0.56",
+      "0.44",
+      "0.96 for intracanalicular",
+      "Early growth risk"
+     ],
+     "id": "2026-12-10",
+     "lock": "c606af397215f190985d35d7efbab4f4e78a4e839afb56a77aa8e5271be34422",
+     "approvedOn": "2026-12-31"
+    }
+   ],
+   "questions": [
+    "How big is my tumour, and has it grown?",
+    "How often will I need a scan?",
+    "How would each option affect my hearing, balance and face?"
+   ],
+   "lock": "3e3c552fdf300641cbfe1c9b9cb4799e5524687ca577c45ec4f677ecf131f948"
+  },
+  "superior-canal-dehiscence": {
+   "name": "Superior canal dehiscence",
+   "alternateName": "SCDS, or third window syndrome",
+   "group": "Inner ear, nerve and keyhole surgery",
+   "tile": "A gap in the bone over a balance canal",
+   "treatmentPage": "/superior-canal-dehiscence-syndrome/",
+   "kind": "condition",
+   "summaryApproved": true,
+   "whatItIs": "A small gap in the bone over one of the balance canals lets sound and pressure leak into it. People may hear their own voice, pulse or footsteps too loudly, or feel dizzy with loud sounds.",
+   "bottomLine": "Diagnosis needs symptoms, tests and a CT scan that all agree. Surgery helps most people whose symptoms are severe.",
+   "known": [
+    {
+     "text": "A CT scan alone is not enough. International experts require at least one typical symptom, one supporting ear or balance test, and a gap seen on a detailed CT scan.",
+     "source": {
+      "pmid": "33522990",
+      "title": "Superior semicircular canal dehiscence syndrome: Diagnostic criteria consensus document of the committee for the classification of vestibular disorders of the Bárány Society",
+      "firstAuthor": "Ward",
+      "others": true,
+      "journal": "J Vestib Res",
+      "year": 2021,
+      "doi": "10.3233/VES-200004"
+     },
+     "mustAppear": [
+      "at least one symptom",
+      "at least 1 physiologic test",
+      "high resolution computed tomography"
+     ]
+    },
+    {
+     "text": "After surgery, 60% to 95% of people reported improvement, depending on the symptom. This comes from 34 studies of 1,130 patients.",
+     "source": {
+      "pmid": "41911291",
+      "title": "Comparison of Outcomes in Superior Canal Dehiscence Surgery Using Either Transmastoid or Middle Fossa Surgical Approaches: A Systematic Review and Meta-Analysis",
+      "firstAuthor": "Urichuk",
+      "others": true,
+      "journal": "J Otolaryngol Head Neck Surg",
+      "year": 2026,
+      "doi": "10.1177/19160216261435611"
+     },
+     "mustAppear": [
+      "1130 patients",
+      "34 manuscripts",
+      "60%-95%"
+     ]
+    },
+    {
+     "text": "Reaching the canal from above or through the bone behind the ear gave broadly similar results. Hearing tests changed little.",
+     "source": {
+      "pmid": "41911291",
+      "title": "Comparison of Outcomes in Superior Canal Dehiscence Surgery Using Either Transmastoid or Middle Fossa Surgical Approaches: A Systematic Review and Meta-Analysis",
+      "firstAuthor": "Urichuk",
+      "others": true,
+      "journal": "J Otolaryngol Head Neck Surg",
+      "year": 2026,
+      "doi": "10.1177/19160216261435611"
+     },
+     "mustAppear": [
+      "only minor differences in symptom resolution",
+      "No significant post-operative objective changes"
+     ]
+    }
+   ],
+   "uncertain": "The condition is uncommon and there are few fair trials. Most results come from surgeons reporting their own patients.",
+   "newStudies": [
+    {
+     "status": "approved",
+     "issue": "2026-12",
+     "level": "Early",
+     "headline": "The symptoms show up on balance and vision tests",
+     "did": "Researchers tested 16 people waiting for surgery and 16 healthy people of the same age and sex.",
+     "found": "The affected balance canal responded less than normal, and people with the condition had more symptoms and did worse on tests of daily function.",
+     "means": "If you feel unsteady or your vision jumps, balance testing may help explain why.",
+     "limits": "A very small study, done before surgery. It does not show whether treatment corrects the problem.",
+     "source": {
+      "pmid": "43102984",
+      "title": "Preoperative symptom, behavioral, and physiologic burden in superior canal dehiscence syndrome",
+      "firstAuthor": "Millar",
+      "others": true,
+      "journal": "J Vestib Res",
+      "year": 2026,
+      "doi": "10.1177/09574271261511513"
+     },
+     "mustAppear": [
+      "sixteen individuals",
+      "sixteen age- and sex-matched",
+      "significantly reduced in the SCDS",
+      "reduced functional performance"
+     ],
+     "id": "2026-12-11",
+     "lock": "685c2df9f420227e33e04a3c70ace55a1fd3e9e870cb75284883650b0e730432",
+     "approvedOn": "2026-12-31"
+    }
+   ],
+   "questions": [
+    "Do my symptoms, tests and scan all agree?",
+    "Which of my symptoms is surgery most likely to help?",
+    "What happens if I choose not to have surgery?"
+   ],
+   "lock": "44e0dd79620f06a4c5a38485a1db73fc8fcfcd667207fbc404c72cff8d2b05ba"
+  },
+  "endoscopic-ear-surgery": {
+   "name": "Keyhole ear surgery",
+   "alternateName": "Endoscopic ear surgery",
+   "group": "Inner ear, nerve and keyhole surgery",
+   "tile": "Operating through the ear canal with a small camera",
+   "treatmentPage": "/articles/getting-started-in-endoscopic-ear-surgery/",
+   "kind": "procedure",
+   "summaryApproved": true,
+   "whatItIs": "In endoscopic surgery the surgeon works through the ear canal using a thin camera, often without a cut behind the ear. It is used for ear drum repair, cholesteatoma and stapes surgery.",
+   "bottomLine": "Results are at least similar to microscope surgery for many operations, often with less pain. Not every ear is suitable.",
+   "known": [
+    {
+     "text": "For ear drum repair, 43 studies of 3,712 patients found similar success and hearing. Keyhole surgery was linked to less pain, a shorter operation and better-rated scars.",
+     "source": {
+      "pmid": "38140741",
+      "title": "Endoscopic Versus Microscopic Type I Tympanoplasty: An Updated Systematic Review and Meta-analysis",
+      "firstAuthor": "Wang",
+      "others": true,
+      "journal": "Otolaryngol Head Neck Surg",
+      "year": 2024,
+      "doi": "10.1002/ohn.597"
+     },
+     "mustAppear": [
+      "Forty-three studies",
+      "3712 patients",
+      "No significant differences in graft success rate",
+      "cosmetic"
+     ]
+    },
+    {
+     "text": "A small, careful trial found no difference. In 31 adults having ear drum repair, hearing, pain and return to work were similar with either method.",
+     "source": {
+      "pmid": "40690198",
+      "title": "Endoscopic Versus Microscopic Tympanoplasty: A Single-Blinded Randomized Comparative Trial",
+      "firstAuthor": "Govindan",
+      "others": true,
+      "journal": "Otol Neurotol",
+      "year": 2025,
+      "doi": "10.1097/MAO.0000000000004590"
+     },
+     "mustAppear": [
+      "Fifteen received microscopy, and 16 received endoscopy",
+      "no differences in any audiometric or patient-reported"
+     ]
+    },
+    {
+     "text": "In children with cholesteatoma, less disease was left behind or came back after keyhole surgery in pooled results. Ear drum repair worked equally well with both.",
+     "source": {
+      "pmid": "30593662",
+      "title": "Comparison of endoscopic and microscopic ear surgery in pediatric patients: A meta-analysis",
+      "firstAuthor": "Han",
+      "others": true,
+      "journal": "Laryngoscope",
+      "year": 2019,
+      "doi": "10.1002/lary.27556"
+     },
+     "mustAppear": [
+      "significantly lower in the EES group",
+      "not statistically different"
+     ]
+    }
+   ],
+   "uncertain": "Many studies come from surgeons who favour one method. Prof Patel prefers the keyhole approach and teaches it, so ask how it compares for your ear.",
+   "newStudies": [
+    {
+     "status": "approved",
+     "issue": "2026-12",
+     "level": "Early",
+     "headline": "Keyhole stapes surgery: results from nine hospitals",
+     "did": "Nine specialist centres pooled their results from 159 patients having keyhole surgery for a stuck hearing bone.",
+     "found": "About 56% had their hearing gap closed to within 10 decibels, whether it was a first or a repeat operation. About 16% had short-lived dizziness and 5% noticed a change in taste.",
+     "means": "Results from many hospitals can be more modest than results from one expert centre. Ask your surgeon for their own figures.",
+     "limits": "There was no comparison with microscope surgery, and only 21 people had repeat surgery.",
+     "source": {
+      "pmid": "43244480",
+      "title": "Hearing Outcomes and Complications of Primary and Revision Endoscopic Stapes Surgery: A Multicenter Cohort Study",
+      "firstAuthor": "Choi",
+      "others": true,
+      "journal": "Otolaryngol Head Neck Surg",
+      "year": 2026,
+      "doi": "10.1002/ohn.70556"
+     },
+     "mustAppear": [
+      "Nine tertiary",
+      "159 patients",
+      "55.8%",
+      "57.1%",
+      "15.7%",
+      "5.0%",
+      "21 revision"
+     ],
+     "id": "2026-12-12",
+     "lock": "579891b0268e8ece4847df153de9e51f121a46345d7a7eea3317a310ddc2ed42",
+     "approvedOn": "2026-12-31"
+    }
+   ],
+   "questions": [
+    "Is my ear suitable for keyhole surgery?",
+    "What are your own results for this operation?",
+    "What would make you switch to a cut behind the ear?"
+   ],
+   "lock": "485b7ab411efffda798d5163c72c758059ca75a2b585a55f48daf8d20fcc1860"
+  }
+ }
+}
